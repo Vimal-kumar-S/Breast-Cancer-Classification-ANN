@@ -1,0 +1,99 @@
+
+BREAST CANCER CLASSIFICATION USING ARTIFICIAL NEURAL NETWORK (ANN)
+
+1. MODEL ARCHITECTURE OVERVIEW
+
+The ANN model classifies breast cancer tumours into two categories:
+0 - Malignant
+1 - Benign
+
+The model uses 30 numerical input features from the Scikit-learn Breast Cancer dataset.
+
+2. ANN ARCHITECTURE
+
+Input Layer:
+- 30 Features
+
+Hidden Layer 1:
+- 16 Neurons
+- Activation Function: ReLU
+
+Hidden Layer 2:
+- 8 Neurons
+- Activation Function: ReLU
+
+Output Layer:
+- 1 Neuron
+- Activation Function: Sigmoid
+
+3. ARCHITECTURE FLOW
+
+Input (30)
+    |
+Dense Layer (16, ReLU)
+    |
+Dense Layer (8, ReLU)
+    |
+Output Layer (1, Sigmoid)
+    |
+Prediction (Malignant / Benign)
+
+4. TRAINABLE PARAMETERS
+
+Input to Hidden Layer 1: 496
+Hidden Layer 1 to Hidden Layer 2: 136
+Hidden Layer 2 to Output Layer: 9
+
+Total Trainable Parameters: 641
+
+5. MODEL CONFIGURATION
+
+Optimizer: Adam
+Loss Function: Binary Crossentropy
+Evaluation Metric: Accuracy
+Number of Epochs: 30
+Batch Size: 16
+Validation Split: 20%
+Training Data: 80%
+Testing Data: 20%
+
+6. ACTIVATION FUNCTIONS
+
+ReLU:
+Used in hidden layers to learn complex patterns.
+
+Sigmoid:
+Used in the output layer to generate a probability between 0 and 1.
+
+Classification Threshold:
+Probability >= 0.5: Benign (1)
+Probability < 0.5: Malignant (0)
+
+7. PYTHON MODEL IMPLEMENTATION
+
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import Input, Dense
+
+model = Sequential([
+    Input(shape=(30,)),
+    Dense(16, activation='relu'),
+    Dense(8, activation='relu'),
+    Dense(1, activation='sigmoid')
+])
+
+model.compile(
+    optimizer='adam',
+    loss='binary_crossentropy',
+    metrics=['accuracy']
+)
+
+model.summary()
+
+8. CONCLUSION
+
+The ANN model uses two hidden layers with 16 and 8 neurons.
+The Sigmoid output layer performs binary classification to predict
+whether a tumour is Malignant or Benign.
+
+This is an academic project and is not clinically validated
+for medical diagnosis.

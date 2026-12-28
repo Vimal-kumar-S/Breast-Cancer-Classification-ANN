@@ -1,0 +1,61 @@
+
+BREAST CANCER CLASSIFICATION USING ANN
+
+1. PROJECT INTRODUCTION
+
+This project uses an Artificial Neural Network (ANN)
+to classify breast cancer tumours into Malignant and Benign.
+
+2. DATASET
+
+Dataset: Scikit-learn Breast Cancer Dataset
+Total Records: 569
+Input Features: 30
+Output Classes: Malignant and Benign
+
+3. DATA PREPROCESSING
+
+The dataset was divided into 80% training data
+and 20% testing data.
+
+StandardScaler was used to standardize the input features.
+The scaler was fitted only on the training data.
+
+4. MODEL ARCHITECTURE
+
+Input Layer: 30 Features
+Hidden Layer 1: 16 Neurons (ReLU)
+Hidden Layer 2: 8 Neurons (ReLU)
+Output Layer: 1 Neuron (Sigmoid)
+
+Optimizer: Adam
+Loss Function: Binary Crossentropy
+Epochs: 30
+Batch Size: 16
+
+5. MODEL RESULTS
+
+Training Accuracy: 98.63%
+Testing Accuracy: 95.61%
+
+The model achieved 98.63% accuracy on training data
+and 95.61% accuracy on testing data.
+
+The small difference between training and testing
+accuracy indicates good generalization performance.
+
+6. CONCLUSION
+
+The ANN model was trained to classify breast cancer
+tumours into Malignant and Benign categories.
+
+The model performance was evaluated using accuracy,
+precision, recall, F1-score and confusion matrix.
+
+The actual test results should be considered when
+interpreting the model performance.
+
+IMPORTANT:
+This project is for academic purposes only.
+It is not clinically validated and must not be used
+for real-world medical diagnosis.
