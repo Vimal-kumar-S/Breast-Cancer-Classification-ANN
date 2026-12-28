@@ -174,7 +174,8 @@ This project is developed for educational and academic purposes only. It is not 
 B.Tech – Artificial Intelligence and Data Science
 
 GitHub: [Vimal-kumar-S](https://github.com/Vimal-kumar-S)
+## 🌐 Project Dashboard
 
-## 🌐 Live Dashboard
+Here is the dashboard of the Breast Cancer Classification using ANN project.
 
-[Click here to view the Breast Cancer ANN Dashboard](https://vimal-kumar-s.github.io/Breast-Cancer-Classification-ANN/)
+![Breast Cancer ANN Dashboard](Breast_Cancer_Dashboard.png)
